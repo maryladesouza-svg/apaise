@@ -31,8 +31,8 @@ document.addEventListener("DOMContentLoaded", () => {
   // 3. Onglets Personas (Nathalie, Karim, Emma)
   const personas = {
     nathalie: {
-      name: "Nathalie Diop — La décideuse B2B",
-      role: "Directrice d’une clinique privée · Cible acheteuse",
+      name: "Pourquoi travailler avec APAÏS au sein de votre établissement ?",
+      role: "Directeur d'un établissement de santé",
       quote:
         "« Je souhaite améliorer la qualité des soins sans négliger le bien-être de mes équipes. »",
       objectifs:
@@ -49,8 +49,8 @@ document.addEventListener("DOMContentLoaded", () => {
         "Message clé : « Un établissement plus inclusif, pour ceux qui soignent comme pour ceux qui sont soignés. »",
     },
     karim: {
-      name: "Karim Benali — Le professionnel de santé",
-      role: "Infirmier en milieu hospitalier · Hypersensibilité auditive et lumineuse",
+      name: "Comment APAÏS peut-il améliorer vos conditions de travail ?",
+      role: "Personnel d'un établissement de santé",
       quote:
         "« Je prends soin des autres toute la journée, mais mon environnement de travail peut aussi être éprouvant pour moi. »",
       objectifs:
@@ -67,8 +67,8 @@ document.addEventListener("DOMContentLoaded", () => {
         "Message clé : « Prendre soin de ceux qui prennent soin des autres. »",
     },
     emma: {
-      name: "Emma Laurent — La patiente",
-      role: "Étudiante en master · Personne autiste présentant des hypersensibilités",
+      name: "Comment l'accompagnement d'APAÏS pourrait-il améliorer votre expérience de soins ?",
+      role: "Patient présentant des hypersensibilités",
       quote:
         "« Ce n’est pas forcément la consultation qui m’angoisse, mais tout ce qui l’entoure. »",
       objectifs:
