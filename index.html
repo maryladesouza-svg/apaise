@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APAÏS — Adaptation sensorielle et cognitive des établissements de santé</title>
+  <meta
+    name="description"
+    content="APAÏS accompagne les hôpitaux, cliniques et établissements médico-sociaux vers des environnements de soins et de travail apaisants, inclusifs et accessibles."
+  />
+  <link rel="icon" type="image/png" href="assets/icone-apais.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Titan+One&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Bandeau prototype pédagogique -->
+  <div class="demo-banner" role="note">
+    <span>Prototype de démonstration — Projet entrepreneurial APAÏS (Groupe 20 · M1 UFR3S ILIS)</span>
+    <button type="button" id="calmModeBtn" class="calm-toggle" aria-pressed="false">
+      Mode ultra-apaisé : OFF
+    </button>
+  </div>
+
+  <!-- Navigation principale -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="brand-link" aria-label="Accueil APAÏS">
+        <img src="assets/logo-apais.png" alt="Logo APAÏS" class="brand-logo" />
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="mainNav"
+        aria-label="Ouvrir le menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+        <a href="#problematique">Le constat</a>
+        <a href="#offre">Notre offre</a>
+        <a href="#beneficiaires">Pour qui ?</a>
+        <a href="#plateforme-demo">Démo patient</a>
+        <a href="#valeurs-equipe">Valeurs &amp; Équipe</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Demander un audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="accueil">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="petal-shape petal-1"></div>
+        <div class="petal-shape petal-2"></div>
+        <div class="petal-shape petal-3"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-badge">
+            <img src="assets/icone-apais.png" alt="" class="pill-icon" />
+            <span>Entreprise B2B · Santé &amp; Inclusion sensorielle</span>
+          </div>
+
+          <h1>Et si l’hôpital devenait un lieu apaisant pour chacun ?</h1>
+
+          <p class="hero-lead">
+            <strong>APAÏS</strong> conçoit des solutions globales d’adaptation sensorielle et cognitive pour les
+            <strong>établissements de santé</strong> : audits sur site, aménagement des espaces, kits sensoriels,
+            plateforme numérique de préparation aux soins et formation des équipes.
+          </p>
+
+          <blockquote class="hero-tagline">
+            « Un établissement plus inclusif, pour ceux qui soignent comme pour ceux qui sont soignés. »
+          </blockquote>
+
+          <div class="hero-actions">
+            <a href="#offre" class="btn btn-primary">Découvrir la solution globale</a>
+            <a href="#plateforme-demo" class="btn btn-secondary">Tester l’aperçu patient</a>
+          </div>
+
+          <div class="target-tags" aria-label="Établissements accompagnés">
+            <span>Hôpitaux &amp; CHU</span>
+            <span>Cliniques privées</span>
+            <span>Centres d’imagerie</span>
+            <span>EHPAD &amp; Médico-social</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="sunflower-card">
+            <div class="sunflower-ring">
+              <img src="assets/icone-apais.png" alt="Symbole floral APAÏS" class="hero-flower" />
+            </div>
+            <div class="sunflower-card-body">
+              <p class="card-eyebrow">Notre approche intégrée</p>
+              <ul class="mini-pillars">
+                <li><strong>1. Diagnostic</strong> — Mesures acoustiques, lumineuses &amp; parcours</li>
+                <li><strong>2. Espaces &amp; Kits</strong> — Zones calmes, éclairage modulable, casques</li>
+                <li><strong>3. Numérique &amp; IA</strong> — Préparation personnalisée avant la visite</li>
+                <li><strong>4. Humain</strong> — Formation &amp; QVCT des équipes soignantes</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chiffres clés -->
+    <section class="stats-band" aria-label="Données clés et justification du besoin">
+      <div class="container stats-grid">
+        <article class="stat-card">
+          <p class="stat-value">70–90 %</p>
+          <p class="stat-label">des personnes autistes présentent des particularités sensorielles impactant l’accès aux soins.</p>
+          <span class="stat-source">Revues &amp; méta-analyses internationales</span>
+        </article>
+
+        <article class="stat-card">
+          <p class="stat-value">1 sur 6</p>
+          <p class="stat-label">personne concernée en France par un trouble du neurodéveloppement (TSA, TDAH, DYS, TDI).</p>
+          <span class="stat-source">Stratégie nationale TND · info.gouv.fr</span>
+        </article>
+
+        <article class="stat-card">
+          <p class="stat-value">35 dB(A)</p>
+          <p class="stat-label">seuil sonore diurne recommandé par l’OMS, contre 55 à 70 dB souvent mesurés à l’hôpital.</p>
+          <span class="stat-source">Normes OMS &amp; études hospitalières</span>
+        </article>
+
+        <article class="stat-card">
+          <p class="stat-value">2 962</p>
+          <p class="stat-label">établissements de santé en France (publics, privés non lucratifs et cliniques privées).</p>
+          <span class="stat-source">DREES — fin 2024</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Problématique -->
+    <section id="problematique" class="section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Pourquoi APAÏS ?</span>
+          <h2>Un environnement pensé sans les sensibilités devient un frein aux soins</h2>
+          <p>
+            Les établissements sont encore conçus selon des standards d’accueil classiques. Pour les personnes
+            hypersensibles, autistes ou ayant des troubles cognitifs — mais aussi pour les soignants exposés au
+            quotidien — la surcharge sensorielle génère stress, évitement des soins et fatigue professionnelle.
+          </p>
+        </div>
+
+        <div class="dual-grid">
+          <article class="surface-card card-thistle">
+            <div class="card-icon-badge" aria-hidden="true">Patients &amp; Résidents</div>
+            <h3>Quand la consultation commence par une épreuve</h3>
+            <ul class="check-list">
+              <li><strong>Bruits imprévisibles :</strong> alarmes, échos de couloirs, conversations multiples.</li>
+              <li><strong>Éclairages agressifs :</strong> néons froids et contrastes visuels fatigants.</li>
+              <li><strong>Odeurs médicales :</strong> désinfectants forts en espace clos.</li>
+              <li><strong>Attente &amp; imprévus :</strong> manque de repères visuels et difficulté à anticiper les étapes d’un examen.</li>
+            </ul>
+            <p class="card-foot-note">
+              Conséquence : anxiété, difficultés de communication et parfois renoncement aux soins.
+            </p>
+          </article>
+
+          <article class="surface-card card-blue">
+            <div class="card-icon-badge" aria-hidden="true">Professionnels de santé</div>
+            <h3>Prendre soin dans des conditions exigeantes</h3>
+            <ul class="check-list">
+              <li><strong>Exposition continue :</strong> bruit de fond constant, sollicitations simultanées, affluence.</li>
+              <li><strong>Manque d’espaces de récupération :</strong> absence de zones calmes de décompression pour les équipes.</li>
+              <li><strong>Outils insuffisants :</strong> peu de protocoles simples pour anticiper les besoins d’un patient hypersensible.</li>
+              <li><strong>Risque d’épuisement :</strong> surcharge cognitive pesant sur la qualité de vie au travail (QVCT).</li>
+            </ul>
+            <p class="card-foot-note">
+              Conséquence : tensions évitables lors des soins et fatigue sensorielle des soignants.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notre offre globale -->
+    <section id="offre" class="section section-sage">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Solution globale 360°</span>
+          <h2>Quatre leviers complémentaires, du diagnostic au terrain</h2>
+          <p>
+            Contrairement à un fournisseur isolé d’accessoires ou d’application, APAÏS articule
+            <strong>l’environnement physique, le parcours numérique et l’accompagnement humain</strong>.
+          </p>
+        </div>
+
+        <div class="offer-grid">
+          <article class="offer-card">
+            <span class="offer-step">01</span>
+            <h3>Audit &amp; diagnostic sensoriel</h3>
+            <p>
+              Évaluation ergonomique et environnementale sur site pour repérer les sources de surcharge pour les patients et les équipes.
+            </p>
+            <ul>
+              <li>Mesure des nuisances sonores (dB) et lumineuses (lux)</li>
+              <li>Analyse des zones d’attente, flux et signalétique</li>
+              <li>Observation complète du parcours patient</li>
+              <li>Rapport de diagnostic et plan d’action chiffré</li>
+            </ul>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-step">02</span>
+            <h3>Aménagement &amp; kits sensoriels</h3>
+            <p>
+              Transformation modulaire des espaces de soins et mise à disposition de matériel apaisant, compatible avec l’hygiène hospitalière.
+            </p>
+            <ul>
+              <li>Salles d’attente apaisantes &amp; espaces de retrait</li>
+              <li>Éclairage modulable et traitement acoustique</li>
+              <li>Signalétique simplifiée et repères visuels (FALC)</li>
+              <li>Kits : casques anti-bruit, lunettes filtrantes, objets tactiles</li>
+            </ul>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-step">03</span>
+            <h3>Plateforme numérique &amp; IA</h3>
+            <p>
+              Préparation personnalisée avant le rendez-vous pour réduire l’incertitude et informer l’équipe médicale en amont.
+            </p>
+            <ul>
+              <li>Visite virtuelle des locaux et explication des appareils</li>
+              <li>Profil de sensibilités renseigné par le patient</li>
+              <li>Transmission sécurisée aux soignants (avec consentement)</li>
+              <li>Recommandations personnalisées assistées par IA</li>
+            </ul>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-step">04</span>
+            <h3>Formation &amp; suivi d’impact</h3>
+            <p>
+              Sensibilisation des équipes hospitalières et évaluation continue de la qualité des soins et de la QVCT.
+            </p>
+            <ul>
+              <li>Pratiques d’accueil inclusif et communication adaptée</li>
+              <li>Anticipation des situations anxiogènes</li>
+              <li>Sensibilisation aux besoins des collègues hypersensibles</li>
+              <li>Indicateurs avant / après sur l’expérience patient et soignant</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="diff-banner">
+          <div>
+            <h3>La différence APAÏS</h3>
+            <p>
+              Des initiatives comme HandiConsult posent de premiers jalons précieux, mais restent parfois ponctuelles.
+              APAÏS déploie une démarche transversale à l’échelle de tout l’établissement — avec un accompagnement continu et mesurable.
+            </p>
+          </div>
+          <a href="#contact" class="btn btn-primary">Planifier un échange</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bénéficiaires / Personas -->
+    <section id="beneficiaires" class="section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">À qui s’adresse APAÏS ?</span>
+          <h2>Une réponse pensée pour chaque acteur de l’établissement</h2>
+          <p>Sélectionnez un profil issu de notre étude pour voir comment APAÏS répond concrètement à ses attentes.</p>
+        </div>
+
+        <div class="persona-tabs" role="tablist" aria-label="Profils bénéficiaires APAÏS">
+          <button type="button" class="persona-tab active" role="tab" aria-selected="true" data-persona="nathalie">
+            Nathalie Diop · Directrice
+          </button>
+          <button type="button" class="persona-tab" role="tab" aria-selected="false" data-persona="karim">
+            Karim Benali · Infirmier
+          </button>
+          <button type="button" class="persona-tab" role="tab" aria-selected="false" data-persona="emma">
+            Emma Laurent · Patiente
+          </button>
+        </div>
+
+        <div class="persona-panel" id="personaPanel" role="tabpanel">
+          <!-- Rempli dynamiquement par script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Prototype interactif Plateforme Patient -->
+    <section id="plateforme-demo" class="section section-thistle-soft">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Aperçu du produit numérique</span>
+          <h2>Testez le module de préparation avant consultation</h2>
+          <p>
+            Simulez le parcours d’un patient qui prépare sa venue en établissement. Les besoins sélectionnés
+            génèrent instantanément des conseils de préparation et la fiche transmise à l’équipe soignante.
+          </p>
+        </div>
+
+        <div class="proto-grid">
+          <form class="proto-form" id="prepForm">
+            <h3>1. Votre rendez-vous</h3>
+            <label class="field-label" for="examType">Type de prise en charge</label>
+            <select id="examType" class="field-select">
+              <option value="consultation">Consultation médicale</option>
+              <option value="imagerie">Examen d’imagerie (IRM / Radio)</option>
+              <option value="prelevement">Prise de sang / Soin infirmier</option>
+            </select>
+
+            <h3>2. Vos sensibilités prioritaires</h3>
+            <div class="chip-group" role="group" aria-label="Sensibilités sensorielles">
+              <label class="chip-option">
+                <input type="checkbox" name="sensitivity" value="bruit" checked />
+                <span>Bruits &amp; alarmes</span>
+              </label>
+              <label class="chip-option">
+                <input type="checkbox" name="sensitivity" value="lumiere" checked />
+                <span>Lumières vives / néons</span>
+              </label>
+              <label class="chip-option">
+                <input type="checkbox" name="sensitivity" value="attente" />
+                <span>Attente en salle commune</span>
+              </label>
+              <label class="chip-option">
+                <input type="checkbox" name="sensitivity" value="odeurs" />
+                <span>Odeurs médicales</span>
+              </label>
+              <label class="chip-option">
+                <input type="checkbox" name="sensitivity" value="imprevu" checked />
+                <span>Besoin d’anticiper chaque étape</span>
+              </label>
+            </div>
+
+            <label class="consent-row">
+              <input type="checkbox" id="consentShare" checked />
+              <span>J’autorise la transmission de mes préférences à l’équipe soignante avant mon arrivée.</span>
+            </label>
+          </form>
+
+          <div class="proto-output" aria-live="polite">
+            <div class="proto-output-header">
+              <span class="status-pill" id="shareStatus">Fiche prête pour l’équipe</span>
+              <span class="proto-badge">Simulation IA APAÏS</span>
+            </div>
+
+            <div class="proto-card">
+              <h4>Étapes prévues pour votre parcours</h4>
+              <ol id="examStepsList" class="steps-preview"></ol>
+            </div>
+
+            <div class="proto-card">
+              <h4>Adaptations recommandées le jour J</h4>
+              <ul id="adaptationsList" class="adapt-preview"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cadre réglementaire & Financements -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Conformité &amp; Modèle économique</span>
+          <h2>Un investissement soutenu par le cadre légal et les aides publiques</h2>
+        </div>
+
+        <div class="dual-grid">
+          <article class="surface-card card-plain">
+            <h3>Obligations &amp; qualité des soins</h3>
+            <ul class="check-list">
+              <li><strong>Loi Handicap de 2005 (ERP catégorie U) :</strong> accessibilité sensorielle et cognitive, maîtrise acoustique, éclairage non éblouissant, signalétique claire (FALC).</li>
+              <li><strong>Loi du 4 mars 2002 (loi Kouchner) :</strong> respect de la dignité, droit d’exprimer ses besoins spécifiques, accompagnement par une personne de confiance, non-discrimination.</li>
+              <li><strong>Prévention des risques :</strong> sécurisation juridique de l’établissement et amélioration de la satisfaction usagers.</li>
+            </ul>
+          </article>
+
+          <article class="surface-card card-blue-light">
+            <h3>Financements mobilisables</h3>
+            <ul class="check-list">
+              <li><strong>Budget établissement :</strong> prestation d’audit, kit sensoriel (vente ou location), formation et abonnement plateforme.</li>
+              <li><strong>AGEFIPH (secteur privé) :</strong> aide à l’adaptation des postes et environnements de travail des salariés concernés.</li>
+              <li><strong>FIPHFP (secteur public) :</strong> soutien aux hôpitaux publics pour le maintien dans l’emploi et l’aménagement des conditions de travail.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Valeurs & Équipe -->
+    <section id="valeurs-equipe" class="section section-sage">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Identité Groupe 20 · ILIS</span>
+          <h2>Nos valeurs &amp; nos compétences interdisciplinaires</h2>
+          <p>
+            APAÏS réunit 10 étudiantes issues de 8 parcours complémentaires de l’UFR3S – ILIS (Université de Lille)
+            pour couvrir l’ensemble de la chaîne de valeur santé.
+          </p>
+        </div>
+
+        <div class="values-strip" aria-label="Les 7 valeurs d'APAÏS">
+          <div class="value-pill"><span>Personnalité</span><strong>Paix</strong></div>
+          <div class="value-pill"><span>Compétences</span><strong>Discernement</strong></div>
+          <div class="value-pill"><span>Attitude</span><strong>Positivité</strong></div>
+          <div class="value-pill"><span>Management</span><strong>Confiance</strong></div>
+          <div class="value-pill"><span>Relation</span><strong>Empathie</strong></div>
+          <div class="value-pill"><span>Engagement</span><strong>Équité</strong></div>
+          <div class="value-pill"><span>Développement</span><strong>Progrès</strong></div>
+        </div>
+
+        <div class="masters-grid">
+          <article class="master-card">
+            <h4>ERGO</h4>
+            <p>Analyse des interactions patients-soignants-environnement, conception d’espaces adaptés et audits ergonomiques.</p>
+          </article>
+          <article class="master-card">
+            <h4>HBRC &amp; HB</h4>
+            <p>Étude de marché, stratégie commerciale B2B, développement des partenariats et modèle économique.</p>
+          </article>
+          <article class="master-card">
+            <h4>MIAS</h4>
+            <p>Développement de la plateforme numérique, parcours en ligne, analyse de données et recommandations IA.</p>
+          </article>
+          <article class="master-card">
+            <h4>RC (Recherche Clinique)</h4>
+            <p>Évaluation scientifique de l’expérience patient et étude qualité de vie avant/après déploiement.</p>
+          </article>
+          <article class="master-card">
+            <h4>CTS</h4>
+            <p>Fluidification du parcours patient et coordination entre les différents professionnels de santé.</p>
+          </article>
+          <article class="master-card">
+            <h4>QEST</h4>
+            <p>Mesure des facteurs environnementaux (bruit, lumière, qualité de l’air, odeurs) et veille sanitaire.</p>
+          </article>
+          <article class="master-card">
+            <h4>SECTO / SMS</h4>
+            <p>Structuration de l’entreprise, pilotage de projet et relations institutionnelles avec les établissements.</p>
+          </article>
+          <article class="master-card">
+            <h4>EBA</h4>
+            <p>Études épidémiologiques, indicateurs statistiques et mesure objective de l’impact sensoriel.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Demande de démo -->
+    <section id="contact" class="section section-plum">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-kicker kicker-light">Passons à l’action</span>
+          <h2>Construisons des établissements de santé plus humains</h2>
+          <p>
+            Vous dirigez un hôpital, une clinique, un centre d’imagerie ou un établissement médico-social ?
+            Demandez un pré-diagnostic ou une démonstration de la plateforme APAÏS.
+          </p>
+          <p class="contact-quote">« Se faire soigner ne devrait pas être une épreuve sensorielle. »</p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div>
+              <label for="orgName">Établissement</label>
+              <input id="orgName" type="text" placeholder="Ex. Clinique des Lilas / CHU" required />
+            </div>
+            <div>
+              <label for="contactRole">Votre fonction</label>
+              <input id="contactRole" type="text" placeholder="Ex. Direction qualité, Cadre de santé" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="contactEmail">E-mail professionnel</label>
+              <input id="contactEmail" type="email" placeholder="nom@etablissement.fr" required />
+            </div>
+            <div>
+              <label for="needType">Besoin principal</label>
+              <select id="needType">
+                <option>Audit sensoriel complet</option>
+                <option>Aménagement &amp; kits sensoriels</option>
+                <option>Démo plateforme patient</option>
+                <option>Formation des équipes</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="contactMessage">Message (facultatif)</label>
+            <textarea id="contactMessage" rows="3" placeholder="Précisez le service concerné ou vos contraintes..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-light">Envoyer la demande (démo)</button>
+          <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-apais.png" alt="APAÏS" class="footer-logo" />
+        <p>Adaptation sensorielle et cognitive des établissements de santé.</p>
+      </div>
+      <div class="footer-meta">
+        <p><strong>Projet universitaire factice</strong> — UE Création d’entreprise · Groupe 20</p>
+        <p>UFR3S – ILIS · Université de Lille · Charte graphique APAÏS (Direction artistique : Tournesol)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
